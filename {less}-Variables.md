@@ -41,4 +41,10 @@ LESS variables list
 | **@H-padding**  | 0  |  Global H padding |
 | **@H-weight**  | 700 |  Global H font-weight |
 | **@H-line-height**  | 1em  | Global H line-height |
-| **@H-font-family**  | @font-1  | Global H font family |
+| **@H-font-family**  | @font-1  | Global H font-family |
+| **@H1-size**  | 2.2em  | Global H1 font-size|
+| **@H2-size**  | 2em  | Global H2 font-size|
+| **@H3-size**  | 1.8em  | Global H3 font-size|
+| **@H4-size**  | 1.5em  | Global H4 font-size|
+| **@H5-size**  | 1.3em  | Global H5 font-size|
+| **@H6-size**  | 1.2em  | Global H6 font-size|
