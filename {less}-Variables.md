@@ -70,3 +70,18 @@ LESS variables list
 | **@p-padding**  | 0 | Global _P_ element padding  |
 | **@p-margin**  | 0 0 1em 0  | Global _P_ element margin |
 | **@p-small**  | @font-size-small-base | Global font reduction for _small_ element inside P* |
+
+#### Font Utilities Vars
+| Var Name  | Default Value | Description |
+| ------------- | ------------- | ------------- |
+| **@font-weight-light**  | 300 | light font-weight  |
+| **@font-weight-normal**  | 400  | normal font-weight |
+| **@font-weight-medium**  | 500 | medium font-weight |
+| **@font-weight-bold**  | 700 | bold font-weight |
+| **@font-weight-heavy**  |900 | heavy font-weight |
+| **@font-size-xsmall**  | 0.5em | xsmall font-size  |
+| **@font-size-small**  | 0.8em  | small font-size |
+| **@font-size-medium**  | 1.2em | medium font-size |
+| **@font-size-large**  | 1.5em | large font-size |
+| **@font-size-xlarge**  | 1.8em | xlarge font-size |
+
