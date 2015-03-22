@@ -18,6 +18,7 @@ LESS variables list
 
 ### Typography Vars
 
+#### Base font and general settings vars
 | Var Name  | Default Value | Description |
 | ------------- | ------------- | ------------- |
 | **@font-family-base**  | 'Arial',sans-serif  | Font Family  |
@@ -29,3 +30,15 @@ LESS variables list
 | **@font-1**  | 'Arial'  | a custom font |
 | **@font-2**  | 'Georgia'  | a custom font |
 
+#### Headings vars
+
+| Var Name  | Default Value | Description |
+| ------------- | ------------- | ------------- |
+| **@H-small**  | 0.8em | Global font reduction for _small_ element inside H*  |
+| **@H-small-color**  | @gray-middle  | Global H _small_ element color |
+| **@H-color**  | inherit  | Global H color |
+| **@H-margin**  | 0 0 0.5em 0  |  Global H margin |
+| **@H-padding**  | 0  |  Global H padding |
+| **@H-weight**  | 700 |  Global H font-weight |
+| **@H-line-height**  | 1em  | Global H line-height |
+| **@H-font-family**  | @font-1  | Global H font family |
