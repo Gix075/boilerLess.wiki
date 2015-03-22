@@ -2,7 +2,7 @@
 
 | Mixin  | Group |
 | ------------- | ------------- | 
-| **.transition ( @property, @duration, @style )**  | *Transitions* |
+| **.transition ( @property, @duration, @ease)**  | *Transitions* |
 | **.transform ( @transformProperties )** | *Transforms* |
 | **.translate ( @x, @y )** | *Transforms* |
 | **.translate-50** | *Transforms* |
@@ -15,12 +15,12 @@
 
 
 ### Transitions
-**.transition ( @property, @duration, @style: ease-in-out )**<br>
+**.transition ( @property, @duration, @ease )**<br>
 With this mixin you it's possible to set any transition properties, with a common duration and easing<br>
 _Example_
 ```css
   .myClass {
-      .transition( ~"background, color", 0.2s );
+      .transition( ~"background, color", 0.2s, ease-in-out );
   }
 ```
 
