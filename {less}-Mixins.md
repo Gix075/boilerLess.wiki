@@ -77,7 +77,6 @@ This mixin set the value of **top**, **right**, **bottom** and **left**<br>
 _Example_
 ```css
   .myClass {
-       position: absolute;
        .place(10px,10px,10px,10px);
   }
 ```
@@ -90,7 +89,6 @@ This mixin set the value of **width** and **height**<br>
 _Example_
 ```css
   .myClass {
-       position: absolute;
        .size(100px, 200px)
   }
 ```
