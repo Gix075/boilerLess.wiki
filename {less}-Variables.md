@@ -16,6 +16,21 @@ LESS variables list
 | **@text-selection-color**  | @gray-light | selected text color |
 | **@text-selection-shadow**  | none | selected text shadow |
 
+### Link Vars
+| Var Name  | Default Value | Description |
+| ------------- | ------------- | ------------- |
+| **@link-color**  | @gray-middle  | Common link color  |
+| **@link-decoration**  | none  | Common link text-decoration |
+| **@link-hover-color**  | @gray-light  | *hover* status link color |
+| **@link-hover-decoration**  | underline | *hover* status link text-decoration|
+| **@link-active-color**  | @gray-light | *active* status link color |
+| **@link-active-decoration**  | none | *active* status link text-decoration |
+| **@link-visited-color**  | @gray-light  | *visited* status link color |
+| **@link-visited-decoration**  | none  | *visited* status link text-decoration|
+| **@link-focus-color**  | @gray-light | *focus* status link color  |
+| **@link-focus-outline**  | thin dotted transparent  | *focus* status link outline |
+
+
 ### Typography Vars
 
 #### Base font and general settings vars
@@ -48,3 +63,10 @@ LESS variables list
 | **@H4-size**  | 1.5em  | Global H4 font-size|
 | **@H5-size**  | 1.3em  | Global H5 font-size|
 | **@H6-size**  | 1.2em  | Global H6 font-size|
+
+#### Paragraph Vars
+| Var Name  | Default Value | Description |
+| ------------- | ------------- | ------------- |
+| **@p-padding**  | 0 | Global _P_ element padding  |
+| **@p-margin**  | 0 0 1em 0  | Global _P_ element margin |
+| **@p-small**  | @font-size-small-base | Global font reduction for _small_ element inside P* |
