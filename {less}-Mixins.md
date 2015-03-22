@@ -1,5 +1,10 @@
 # Mixins
 
+| Mixin  | Desc |
+| ------------- | ------------- | 
+| **.transition ( @property, @duration, @style: ease-in-out )**  | **Transitions**<br>With this mixin you it's possible to set any transition properties, with a common duration and easing |
+| **.transform ( @transformProperties )** | **Transforms** <br>This mixin is useful to write all trasform you need to assign to your classes  |
+
 ### Transitions
 **.transition ( @property, @duration, @style: ease-in-out )**<br>
 With this mixin you it's possible to set any transition properties, with a common duration and easing<br>
