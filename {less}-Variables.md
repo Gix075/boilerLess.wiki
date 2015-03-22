@@ -1,0 +1,31 @@
+# Variables
+LESS variables list
+
+### Global Vars
+
+| Var Name  | Default Value | Description |
+| ------------- | ------------- | ------------- |
+| **@body-margin**  | 40px  | _body_ element margins  |
+| **@body-padding**  | 40px  | _body_ element padding |
+| **@margin**  | 40px  | Standard padding |
+| **@padding**  | 40px  | Standard margins |
+| **@hr-height**  | 1px  | _hr_ element height |
+| **@hr-border**  | 1px solid @gray-light  | _hr_ element border-top|
+| **@hr-padding**  | 0  | _hr_ element padding |
+| **@hr-margin**  | @margin/2 0  | _hr_ element margin|
+| **@text-selection-color**  | @gray-light | selected text color |
+| **@text-selection-shadow**  | none | selected text shadow |
+
+### Typography Vars
+
+| Var Name  | Default Value | Description |
+| ------------- | ------------- | ------------- |
+| **@font-family-base**  | 'Arial',sans-serif  | Font Family  |
+| **@font-size-base**  | 16px  | Standard font size |
+| **@font-size-small-base**  | 0.8em  | Standard font reduction for _small_ element |
+| **@font-weight-base**  | 400  | Standard font weight|
+| **@font-color-base**  | @gray-dark  | Common font color |
+| **@line-height-base**  | 1em  | Generic line-height |
+| **@font-1**  | 'Arial'  | a custom font |
+| **@font-2**  | 'Georgia'  | a custom font |
+
