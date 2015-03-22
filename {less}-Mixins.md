@@ -1,9 +1,18 @@
 # Mixins
 
-| Mixin  | Desc |
+| Mixin  | Group |
 | ------------- | ------------- | 
-| **.transition ( @property, @duration, @style: ease-in-out )**  | **Transitions**<br>With this mixin you it's possible to set any transition properties, with a common duration and easing |
-| **.transform ( @transformProperties )** | **Transforms** <br>This mixin is useful to write all trasform you need to assign to your classes  |
+| **.transition ( @property, @duration, @style )**  | *Transitions* |
+| **.transform ( @transformProperties )** | *Transforms* |
+| **.translate ( @x, @y )** | *Transforms* |
+| **.translate-50** | *Transforms* |
+| **.translate-50X** | *Transforms* |
+| **.translate-50Y** | *Transforms* |
+| **.place(@top,@right,@bottom,@left)** | *Positioning* |
+| **.size(@width, @height)** | *Utils* |
+| **.boxsizing(@property)** | *Utils* |
+| **.ellipsis** | *Utils* |
+
 
 ### Transitions
 **.transition ( @property, @duration, @style: ease-in-out )**<br>
