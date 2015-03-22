@@ -85,3 +85,15 @@ LESS variables list
 | **@font-size-large**  | 1.5em | large font-size |
 | **@font-size-xlarge**  | 1.8em | xlarge font-size |
 
+### Form Vars
+| Var Name  | Default Value | Description |
+| ------------- | ------------- | ------------- |
+| **@inp-color**  | inherit | *input* element text color  |
+| **@inp-border**  | 1px solid @gray-light  | *input* element border|
+| **@inp-radius**  | 6px | *input* element border-radius |
+| **@inp-padding**  | @padding/8 | *input* element padding |
+| **@inp-margin**  | 0 0 @margin/8 0 | *input* element margin |
+| **@label-color**  | inherit | *label* element text color  |
+| **@label-weight**  | @font-weight-bold | *label* element font-weight |
+| **@label-padding**  | @padding/8 | *label* element padding |
+| **@label-margin**  | 0 | *label* element margin |
