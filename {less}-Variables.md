@@ -1,5 +1,5 @@
 # Variables
-LESS variables list
+Complete list of all LESS variables that you can find and customize in **boilerLess-variables.less**
 
 ### Global Vars
 
