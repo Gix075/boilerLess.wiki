@@ -16,6 +16,8 @@ LESS variables list
 | **@text-selection-color**  | @gray-light | selected text color |
 | **@text-selection-shadow**  | none | selected text shadow |
 
+***
+
 ### Link Vars
 | Var Name  | Default Value | Description |
 | ------------- | ------------- | ------------- |
@@ -30,6 +32,8 @@ LESS variables list
 | **@link-focus-color**  | @gray-light | *focus* status link color  |
 | **@link-focus-outline**  | thin dotted transparent  | *focus* status link outline |
 
+
+***
 
 ### Typography Vars
 
@@ -85,6 +89,8 @@ LESS variables list
 | **@font-size-large**  | 1.5em | large font-size |
 | **@font-size-xlarge**  | 1.8em | xlarge font-size |
 
+***
+
 ### Form Vars
 | Var Name  | Default Value | Description |
 | ------------- | ------------- | ------------- |
@@ -97,5 +103,33 @@ LESS variables list
 | **@label-weight**  | @font-weight-bold | *label* element font-weight |
 | **@label-padding**  | @padding/8 | *label* element padding |
 | **@label-margin**  | 0 | *label* element margin |
+| **@placeholder-color**  | @gray-light | input *placeholder* color |
+| **@placeholder-size**  | 1em | input *placeholder* font-size |
+| **@placeholder-weight**  | @font-weight-light | input *placeholder* font-weight |
+
+
+***
+
+### Colors
+
+#### B&W
+Black, White and Grays
+
+| Var Name  | Default Value | Description |
+| ------------- | ------------- | ------------- |
+| **@white**  | #fff | your custom white |
+| **@black**  | #050505| your custom black|
+| **@gray-light**  | #ccc | your custom gray(light) |
+| **@gray-middle**  | #555 | your custom gray(middle) |
+| **@gray-dark**  | #333 | your custom gray(dark) |
+
+#### Custom colors
+You can add all other colors you need.
+
+| Var Name  | Default Value | Description |
+| ------------- | ------------- | ------------- |
+| **@color-1**  | #086ed3 | Custom Color 1 |
+| **@color-2**  | #ef9609 | Custom Color 2 |
+| **@color-3**  | #2d9124 | Custom Color 3 |
 
 
