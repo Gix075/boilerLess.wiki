@@ -3,7 +3,9 @@ Here you can read all you need to about using boiler{LESS}
 
 ## How it works
 **boiler{LESS}** is an useful less file for web projects setup. With this tool you can easly setup many basical CSS style rules and write quickly all your style customization.<br>
-boiler{LESS} works as a boilerplate and as a framework with some useful utilities (less mixins and css classes) that you can use in you projects.<br>
+boiler{LESS} works as a boilerplate and as a framework with some useful utilities (less mixins and css classes) that you can use inside your projects.<br>
+Using boiler{LESS} is very simple. We provide two different approachs: the all-in-one file and the singles files.<br> **Wanrning**: both of solutions use boilerLess-variables.less<br>
+
 
 ## The package
 
