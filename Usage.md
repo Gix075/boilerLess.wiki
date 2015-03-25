@@ -5,9 +5,11 @@ Here you can read all you need to about using boiler{LESS}
 **boiler{LESS}** is an useful less file for web projects setup based on HTML5 boilerplate. With this tool you can easly setup many basical CSS style rules and write quickly all your style customization.<br>
 boiler{LESS} works as a boilerplate and as a framework with some useful utilities (less mixins and css classes) that you can use inside your projects.<br>
 Using boiler{LESS} is very simple. We provide two different approachs: 
-* All-in-one file
-* Single files
 
+* All-in-one file (if you like to have all css style inside only one file)
+* Single files (if you like to separate your css style in single files)
+
+Opening index.html you will see that the *"single files"* solution is our default choise. 
 
 ## The package
 
