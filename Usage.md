@@ -11,6 +11,10 @@ Using boiler{LESS} is very simple. We provide two different approachs:
 
 Opening index.html you will see that the *"single files"* solution is our default choise. 
 
+### LESS variables file
+The most importat file of boiler{LESS} is **boilerLess.variables.less** because this file contains all the LESS variables used inside the other .less files.
+If you want know all availables vars, you can see here
+
 ## The package
 
 The package contains LESS, CSS and more files for your projects as: 
