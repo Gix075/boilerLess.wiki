@@ -26,8 +26,4 @@ First, iclude the css files (that are the result of less compile) in your docume
 place your style inside **boilerLess-custom.css**
 
 
-First, include the right stylesheets in your document.<br>
-You can use the all-in-one file (**boilerLess.less**) or the single files (**boilerLess-globals.css**, **boilerLess-custom.css**, **boilerLess-utilities.css**).
-
-
 
