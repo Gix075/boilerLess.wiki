@@ -26,39 +26,6 @@ First, iclude the css files (that are the result of less compile) in your docume
 
 place your style inside **boilerLess-custom.css**
 
-## The package
-
-The package contains LESS, CSS and more files for your projects as: 
-* **jquery**
-* **modernizr**
-* **normalize**
-* **bootstrap**
-* **font awesome**
-
-```html
-   boilerLess/
-      css/
-          boilerLess.css
-          boilerLess-globals.css
-          boilerLess-custom.css
-          boilerLess-utilities.css
-          normalize.css
-          ... [bootstrap and more]
-
-      less/
-          boilerLess.less
-          boilerLess-globals.css
-          boilerLess-custom.less
-          boilerLess-utilities.less
-          boilerLess-variables.less
-
-      resources/... 
-      js/... [jquery,bootstrap and more]
-
-      index.html
-      ...
-
-```
 
 First, include the right stylesheets in your document.<br>
 You can use the all-in-one file (**boilerLess.less**) or the single files (**boilerLess-globals.css**, **boilerLess-custom.css**, **boilerLess-utilities.css**).
