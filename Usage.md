@@ -1,7 +1,6 @@
-# USAGE
 Here you can read all you need to about using boiler{LESS}
 
-### Installation
+## Installation
 First, iclude the css files (that are the result of less compile) in your document
 
 #### Single files solution
