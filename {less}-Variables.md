@@ -73,6 +73,7 @@ Complete list of all LESS variables that you can find and customize in **boilerL
 | ------------- | ------------- | ------------- |
 | **@p-padding**  | 0 | Global _P_ element padding  |
 | **@p-margin**  | 0 0 1em 0  | Global _P_ element margin |
+| **@p-line-height**  | 1.2em  | Global _P_ element line-height |
 | **@p-small**  | @font-size-small-base | Global font reduction for _small_ element inside P* |
 
 #### Font Utilities Vars
