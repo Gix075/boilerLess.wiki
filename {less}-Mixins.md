@@ -92,6 +92,7 @@ _Example_
 ***
 
 ### Positionig
+
 **.place(@top,@right,@bottom,@left)**<br>
 This mixin set the value of **top**, **right**, **bottom** and **left**<br>
 _Example_
@@ -100,8 +101,25 @@ _Example_
        .place(10px,10px,10px,10px);
   }
 ```
+**.ratio_X-X** and **.ratio_content**<br>
+_**Responsive/fluid elements with fixed ratio**_<br>
+With this mixins you can build responsive/fluid elements that scaling mantaining original ratio.
+
+_Example_
+```css
+  .myClass {
+       .ratio_16-9;
+       .myClassInner {
+            .ratio_content;
+       }
+  }
+```
+
+**Ratios:** *.ratio_16-9 , ratio_4-3 , ratio_8-5, ratio_3-2*
+
 
 ***
+
 
 ### Size
 **.size(@width, @height)**<br>
@@ -113,6 +131,8 @@ _Example_
   }
 ```
  
+***
+
 ### Boxsizing
 **.boxsizing(@property)**<br>
 This mixin set the value of **boxsizing**<br>
