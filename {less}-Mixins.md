@@ -12,7 +12,13 @@
 | **.size(@width, @height)** | *Utils* |
 | **.boxsizing(@property)** | *Utils* |
 | **.ellipsis** | *Utils* |
-
+| **.border(@size, @style, @col)** | *Utils* |
+| **.clearfix** or **.cfix** | *Utils* |
+| **.ratio_16-9** | *Utils* |
+| **.ratio_4-3** | *Utils* |
+| **.ratio_8-5** | *Utils* |
+| **.ratio_3-2** | *Utils* |
+| **.ratio_content** | *Utils* |
 
 ### Transitions
 **.transition ( @property, @duration, @ease )**<br>
